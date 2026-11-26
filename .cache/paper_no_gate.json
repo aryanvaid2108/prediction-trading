@@ -4758,5 +4758,39 @@
     "p_model": 0.369,
     "p_market": 0.155,
     "wanted": 28
+  },
+  {
+    "ticker": "KXHIGHAUS-26NOV26-B60.5",
+    "icao": "KAUS",
+    "target": "2026-11-26",
+    "side": "no",
+    "lo": 60.0,
+    "hi": 61.0,
+    "price": 0.39,
+    "count": 1,
+    "maker": false,
+    "realized": null,
+    "pnl": null,
+    "fee": null,
+    "p_model": 0.8545,
+    "p_market": 0.33000000000000007,
+    "wanted": 31
+  },
+  {
+    "ticker": "KXHIGHTLV-26NOV26-B68.5",
+    "icao": "KLAS",
+    "target": "2026-11-26",
+    "side": "no",
+    "lo": 68.0,
+    "hi": 69.0,
+    "price": 0.32,
+    "count": 33,
+    "maker": false,
+    "realized": null,
+    "pnl": null,
+    "fee": null,
+    "p_model": 0.74,
+    "p_market": 0.29000000000000004,
+    "wanted": 33
   }
 ]
