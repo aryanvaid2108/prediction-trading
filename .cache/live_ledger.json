@@ -1987,5 +1987,39 @@
     "p_model": 0.9665,
     "p_market": 0.5,
     "wanted": 28
+  },
+  {
+    "ticker": "KXHIGHTHOU-26NOV27-B64.5",
+    "icao": "KHOU",
+    "target": "2026-11-27",
+    "side": "no",
+    "lo": 64.0,
+    "hi": 65.0,
+    "price": 0.305,
+    "count": 2,
+    "maker": false,
+    "realized": null,
+    "pnl": null,
+    "fee": 0.0296,
+    "p_model": 0.833,
+    "p_market": 0.265,
+    "wanted": 2
+  },
+  {
+    "ticker": "KXHIGHDEN-26NOV27-B62.5",
+    "icao": "KDEN",
+    "target": "2026-11-27",
+    "side": "no",
+    "lo": 62.0,
+    "hi": 63.0,
+    "price": 0.169,
+    "count": 20,
+    "maker": false,
+    "realized": null,
+    "pnl": null,
+    "fee": 0.196,
+    "p_model": 0.401,
+    "p_market": 0.1100000000000001,
+    "wanted": 20
   }
 ]
