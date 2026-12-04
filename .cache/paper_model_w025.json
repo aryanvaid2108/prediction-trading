@@ -661,5 +661,22 @@
     "p_model": 0.9855,
     "p_market": 0.17999999999999994,
     "wanted": 38
+  },
+  {
+    "ticker": "KXHIGHTHOU-26DEC04-B85.5",
+    "icao": "KHOU",
+    "target": "2026-12-04",
+    "side": "no",
+    "lo": 85.0,
+    "hi": 86.0,
+    "price": 0.21,
+    "count": 10,
+    "maker": false,
+    "realized": null,
+    "pnl": null,
+    "fee": null,
+    "p_model": 0.8180000000000001,
+    "p_market": 0.16500000000000004,
+    "wanted": 26
   }
 ]

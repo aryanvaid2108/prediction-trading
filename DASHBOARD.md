@@ -26,17 +26,17 @@ _Generated from the settings the live loop runs with._
 
 ## Paper arms
 
-_Updated 2026-11-27 20:05 UTC · bankroll $150 per arm · stations KNYC · KMDW · KAUS · KLAX · KSFO · KDEN · KPHL · KHOU · KATL · KDFW · KLAS · KMSP · KMSY · KOKC · KPHX · KSEA · fills at the live book's touch, depth-capped · no live orders placed_
+_Updated 2026-12-04 20:00 UTC · bankroll $150 per arm · stations KNYC · KMDW · KAUS · KLAX · KSFO · KDEN · KPHL · KHOU · KATL · KDFW · KLAS · KMSP · KMSY · KOKC · KPHX · KSEA · fills at the live book's touch, depth-capped · no live orders placed_
 
 | Arm | Differs from control | Realized P&L | ROI (on stake) | Win rate | Closed | Open |
 |:--|:--|---:|---:|---:|---:|---:|
-| **control** | live config — Exactly the live rules. Every other arm is judged against this one. | **$-17.08** | -2.6% | 29% | 87 | 91 |
-| **no_gate** | robust_delta=0.0 — No forecast-error check at all. Backtest's best result; takes ~3 trades a day. | **$-66.73** | -6.9% | 25% | 136 | 147 |
-| **gate_15** | robust_delta=1.5 — The stricter 1.5°F check that was live until Sep 4. | **$+2.01** | +0.5% | 29% | 58 | 50 |
-| **model_w1** | model_weight=1.0 — Trusts the model fully, no blending with the market price. | **$-231.97** | -19.7% | 32% | 125 | 117 |
-| **model_w025** | model_weight=0.25 — Leans 75% on the market price. Fewest trades, smallest drawdown in backtest. | **$-96.97** | -52.0% | 10% | 39 | 0 |
+| **control** | live config — Exactly the live rules. Every other arm is judged against this one. | **$-17.08** | -2.6% | 29% | 87 | 93 |
+| **no_gate** | robust_delta=0.0 — No forecast-error check at all. Backtest's best result; takes ~3 trades a day. | **$-66.73** | -6.9% | 25% | 136 | 149 |
+| **gate_15** | robust_delta=1.5 — The stricter 1.5°F check that was live until Sep 4. | **$+2.01** | +0.5% | 29% | 58 | 51 |
+| **model_w1** | model_weight=1.0 — Trusts the model fully, no blending with the market price. | **$-231.97** | -19.7% | 32% | 125 | 119 |
+| **model_w025** | model_weight=0.25 — Leans 75% on the market price. Fewest trades, smallest drawdown in backtest. | **$-96.97** | -52.0% | 10% | 39 | 1 |
 | **early** | ticks=(15, 17) — Enters only at the 11:00 and 13:00 ET ticks, never the afternoon. | **$-118.36** | -11.9% | 30% | 122 | 0 |
-| **w15_025** | w15=0.25 — Trusts the model only 25% at the 11:00 ET tick, where it leans on forecasts alone; 50% later. The only 11:00 setting positive under both backtest bounds. | **$-27.92** | -5.3% | 26% | 68 | 78 |
+| **w15_025** | w15=0.25 — Trusts the model only 25% at the 11:00 ET tick, where it leans on forecasts alone; 50% later. The only 11:00 setting positive under both backtest bounds. | **$-27.92** | -5.3% | 26% | 68 | 80 |
 
 ## Control arm
 
@@ -47,8 +47,8 @@ _Updated 2026-11-27 20:05 UTC · bankroll $150 per arm · stations KNYC · KMDW 
 | KATL | 22 | 9 | 13 | $+111.47 |
 | KAUS | 8 | 5 | 3 | $-16.62 |
 | KDEN | 13 | 9 | 4 | $-7.86 |
-| KDFW | 5 | 4 | 1 | $+13.70 |
-| KHOU | 13 | 8 | 5 | $-6.08 |
+| KDFW | 6 | 5 | 1 | $+13.70 |
+| KHOU | 14 | 9 | 5 | $-6.08 |
 | KLAS | 10 | 4 | 6 | $-13.82 |
 | KLAX | 14 | 4 | 10 | $-16.60 |
 | KMDW | 16 | 9 | 7 | $+32.46 |
@@ -74,8 +74,6 @@ xychart-beta
 
 | Station | Settles | Bucket | Side | Price | Qty |
 |:--|:--|:--|:--|--:|--:|
-| KMDW | 2026-10-26 | 64–65° | NO | $0.38 | 15 |
-| KATL | 2026-10-29 | 76–77° | NO | $0.22 | 23 |
 | KMSP | 2026-10-29 | ≤55° | YES | $0.24 | 47 |
 | KDEN | 2026-10-31 | ≤57° | NO | $0.30 | 37 |
 | KHOU | 2026-10-31 | 81–82° | YES | $0.22 | 24 |
@@ -94,6 +92,8 @@ xychart-beta
 | KMDW | 2026-11-21 | 70–71° | NO | $0.52 | 28 |
 | KLAS | 2026-11-26 | 68–69° | NO | $0.32 | 33 |
 | KSEA | 2026-11-27 | 48–49° | NO | $0.49 | 2 |
+| KDFW | 2026-12-04 | 74–75° | NO | $0.34 | 30 |
+| KHOU | 2026-12-04 | 85–86° | NO | $0.21 | 10 |
 
 ### Recently settled
 
