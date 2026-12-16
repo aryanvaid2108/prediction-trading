@@ -4843,5 +4843,39 @@
     "p_model": 0.995,
     "p_market": 0.30000000000000004,
     "wanted": 44
+  },
+  {
+    "ticker": "KXHIGHTHOU-26DEC16-B68.5",
+    "icao": "KHOU",
+    "target": "2026-12-16",
+    "side": "yes",
+    "lo": 68.0,
+    "hi": 69.0,
+    "price": 0.23,
+    "count": 35,
+    "maker": false,
+    "realized": null,
+    "pnl": null,
+    "fee": null,
+    "p_model": 0.5955,
+    "p_market": 0.2,
+    "wanted": 35
+  },
+  {
+    "ticker": "KXHIGHTLV-26DEC16-B58.5",
+    "icao": "KLAS",
+    "target": "2026-12-16",
+    "side": "no",
+    "lo": 58.0,
+    "hi": 59.0,
+    "price": 0.19,
+    "count": 16,
+    "maker": false,
+    "realized": null,
+    "pnl": null,
+    "fee": null,
+    "p_model": 0.516,
+    "p_market": 0.16500000000000004,
+    "wanted": 36
   }
 ]
