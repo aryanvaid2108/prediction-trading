@@ -2038,5 +2038,22 @@
     "p_model": 0.995,
     "p_market": 0.26,
     "wanted": 17
+  },
+  {
+    "ticker": "KXHIGHTNOLA-26DEC19-B55.5",
+    "icao": "KMSY",
+    "target": "2026-12-19",
+    "side": "no",
+    "lo": 55.0,
+    "hi": 56.0,
+    "price": 0.268,
+    "count": 5,
+    "maker": false,
+    "realized": null,
+    "pnl": null,
+    "fee": 0.0685,
+    "p_model": 0.6305000000000001,
+    "p_market": 0.245,
+    "wanted": 5
   }
 ]
