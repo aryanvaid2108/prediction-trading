@@ -1970,5 +1970,22 @@
     "p_model": 0.9845,
     "p_market": 0.35,
     "wanted": 40
+  },
+  {
+    "ticker": "KXHIGHAUS-26DEC19-B66.5",
+    "icao": "KAUS",
+    "target": "2026-12-19",
+    "side": "no",
+    "lo": 66.0,
+    "hi": 67.0,
+    "price": 0.29,
+    "count": 22,
+    "maker": false,
+    "realized": null,
+    "pnl": null,
+    "fee": null,
+    "p_model": 0.8200000000000001,
+    "p_market": 0.255,
+    "wanted": 45
   }
 ]
