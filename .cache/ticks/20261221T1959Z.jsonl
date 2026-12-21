@@ -1,0 +1,8 @@
+{"ts": "2026-12-21T19:59:11+00:00", "slot": 19, "target": "2026-12-21", "icao": "KNYC", "error": "ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exc"}
+{"ts": "2026-12-21T19:59:11+00:00", "slot": 19, "target": "2026-12-21", "icao": "KMDW", "error": "ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exc"}
+{"ts": "2026-12-21T19:59:11+00:00", "slot": 19, "target": "2026-12-21", "icao": "KSFO", "error": "ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exc"}
+{"ts": "2026-12-21T19:59:11+00:00", "slot": 19, "target": "2026-12-21", "icao": "KDEN", "error": "ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exc"}
+{"ts": "2026-12-21T19:59:11+00:00", "slot": 19, "target": "2026-12-21", "icao": "KHOU", "error": "ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exc"}
+{"ts": "2026-12-21T19:59:11+00:00", "slot": 19, "target": "2026-12-21", "icao": "KDFW", "error": "ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exc"}
+{"ts": "2026-12-21T19:59:11+00:00", "slot": 19, "target": "2026-12-21", "icao": "KMSP", "error": "ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exc"}
+{"ts": "2026-12-21T19:59:11+00:00", "slot": 19, "target": "2026-12-21", "icao": "KMSY", "error": "ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exc"}
