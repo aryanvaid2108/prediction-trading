@@ -4299,5 +4299,39 @@
     "p_model": 0.6545000000000001,
     "p_market": 0.33499999999999996,
     "wanted": 40
+  },
+  {
+    "ticker": "KXHIGHTSFO-26DEC23-B54.5",
+    "icao": "KSFO",
+    "target": "2026-12-23",
+    "side": "no",
+    "lo": 54.0,
+    "hi": 55.0,
+    "price": 0.36,
+    "count": 6,
+    "maker": false,
+    "realized": null,
+    "pnl": null,
+    "fee": null,
+    "p_model": 0.641,
+    "p_market": 0.355,
+    "wanted": 41
+  },
+  {
+    "ticker": "KXHIGHTSEA-26DEC23-B44.5",
+    "icao": "KSEA",
+    "target": "2026-12-23",
+    "side": "no",
+    "lo": 44.0,
+    "hi": 45.0,
+    "price": 0.46,
+    "count": 5,
+    "maker": false,
+    "realized": null,
+    "pnl": null,
+    "fee": null,
+    "p_model": 0.71,
+    "p_market": 0.42999999999999994,
+    "wanted": 32
   }
 ]
