@@ -2650,5 +2650,39 @@
     "p_model": 0.641,
     "p_market": 0.265,
     "wanted": 29
+  },
+  {
+    "ticker": "KXHIGHTHOU-26DEC24-B51.5",
+    "icao": "KHOU",
+    "target": "2026-12-24",
+    "side": "no",
+    "lo": 51.0,
+    "hi": 52.0,
+    "price": 0.44,
+    "count": 33,
+    "maker": false,
+    "realized": null,
+    "pnl": null,
+    "fee": null,
+    "p_model": 0.912,
+    "p_market": 0.405,
+    "wanted": 33
+  },
+  {
+    "ticker": "KXHIGHTNOLA-26DEC24-B50.5",
+    "icao": "KMSY",
+    "target": "2026-12-24",
+    "side": "no",
+    "lo": 50.0,
+    "hi": 51.0,
+    "price": 0.17,
+    "count": 10,
+    "maker": false,
+    "realized": null,
+    "pnl": null,
+    "fee": null,
+    "p_model": 0.625,
+    "p_market": 0.16500000000000004,
+    "wanted": 59
   }
 ]
