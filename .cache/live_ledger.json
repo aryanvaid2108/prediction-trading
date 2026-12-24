@@ -2072,5 +2072,22 @@
     "p_model": 0.8985,
     "p_market": 0.245,
     "wanted": 3
+  },
+  {
+    "ticker": "KXHIGHDEN-26DEC24-B44.5",
+    "icao": "KDEN",
+    "target": "2026-12-24",
+    "side": "no",
+    "lo": 44.0,
+    "hi": 45.0,
+    "price": 0.3288,
+    "count": 8,
+    "maker": false,
+    "realized": null,
+    "pnl": null,
+    "fee": 0.1232,
+    "p_model": 0.7255,
+    "p_market": 0.29000000000000004,
+    "wanted": 8
   }
 ]
