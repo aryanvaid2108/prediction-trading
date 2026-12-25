@@ -26,17 +26,17 @@ _Generated from the settings the live loop runs with._
 
 ## Paper arms
 
-_Updated 2026-12-24 18:41 UTC · bankroll $150 per arm · stations KNYC · KMDW · KAUS · KLAX · KSFO · KDEN · KPHL · KHOU · KATL · KDFW · KLAS · KMSP · KMSY · KOKC · KPHX · KSEA · fills at the live book's touch, depth-capped · no live orders placed_
+_Updated 2026-12-25 18:00 UTC · bankroll $150 per arm · stations KNYC · KMDW · KAUS · KLAX · KSFO · KDEN · KPHL · KHOU · KATL · KDFW · KLAS · KMSP · KMSY · KOKC · KPHX · KSEA · fills at the live book's touch, depth-capped · no live orders placed_
 
 | Arm | Differs from control | Realized P&L | ROI (on stake) | Win rate | Closed | Open |
 |:--|:--|---:|---:|---:|---:|---:|
-| **control** | live config — Exactly the live rules. Every other arm is judged against this one. | **$-17.08** | -2.6% | 29% | 87 | 107 |
-| **no_gate** | robust_delta=0.0 — No forecast-error check at all. Backtest's best result; takes ~3 trades a day. | **$-66.73** | -6.9% | 25% | 136 | 167 |
-| **gate_15** | robust_delta=1.5 — The stricter 1.5°F check that was live until Sep 4. | **$+2.01** | +0.5% | 29% | 58 | 63 |
-| **model_w1** | model_weight=1.0 — Trusts the model fully, no blending with the market price. | **$-231.97** | -19.7% | 32% | 125 | 132 |
-| **model_w025** | model_weight=0.25 — Leans 75% on the market price. Fewest trades, smallest drawdown in backtest. | **$-89.19** | -47.3% | 12% | 40 | 2 |
-| **early** | ticks=(15, 17) — Enters only at the 11:00 and 13:00 ET ticks, never the afternoon. | **$-118.78** | -11.8% | 30% | 131 | 2 |
-| **w15_025** | w15=0.25 — Trusts the model only 25% at the 11:00 ET tick, where it leans on forecasts alone; 50% later. The only 11:00 setting positive under both backtest bounds. | **$-27.92** | -5.3% | 26% | 68 | 90 |
+| **control** | live config — Exactly the live rules. Every other arm is judged against this one. | **$-17.08** | -2.6% | 29% | 87 | 110 |
+| **no_gate** | robust_delta=0.0 — No forecast-error check at all. Backtest's best result; takes ~3 trades a day. | **$-66.73** | -6.9% | 25% | 136 | 172 |
+| **gate_15** | robust_delta=1.5 — The stricter 1.5°F check that was live until Sep 4. | **$+2.01** | +0.5% | 29% | 58 | 66 |
+| **model_w1** | model_weight=1.0 — Trusts the model fully, no blending with the market price. | **$-231.97** | -19.7% | 32% | 125 | 137 |
+| **model_w025** | model_weight=0.25 — Leans 75% on the market price. Fewest trades, smallest drawdown in backtest. | **$-92.90** | -48.3% | 12% | 42 | 4 |
+| **early** | ticks=(15, 17) — Enters only at the 11:00 and 13:00 ET ticks, never the afternoon. | **$-135.67** | -13.2% | 30% | 133 | 3 |
+| **w15_025** | w15=0.25 — Trusts the model only 25% at the 11:00 ET tick, where it leans on forecasts alone; 50% later. The only 11:00 setting positive under both backtest bounds. | **$-27.92** | -5.3% | 26% | 68 | 93 |
 
 ## Control arm
 
@@ -47,13 +47,13 @@ _Updated 2026-12-24 18:41 UTC · bankroll $150 per arm · stations KNYC · KMDW 
 | KATL | 22 | 9 | 13 | $+111.47 |
 | KAUS | 9 | 6 | 3 | $-16.62 |
 | KDEN | 14 | 10 | 4 | $-7.86 |
-| KDFW | 6 | 5 | 1 | $+13.70 |
-| KHOU | 17 | 12 | 5 | $-6.08 |
+| KDFW | 7 | 6 | 1 | $+13.70 |
+| KHOU | 18 | 13 | 5 | $-6.08 |
 | KLAS | 12 | 6 | 6 | $-13.82 |
 | KLAX | 15 | 5 | 10 | $-16.60 |
 | KMDW | 17 | 10 | 7 | $+32.46 |
 | KMSP | 16 | 10 | 6 | $-10.83 |
-| KMSY | 8 | 4 | 4 | $-24.84 |
+| KMSY | 9 | 5 | 4 | $-24.84 |
 | KNYC | 6 | 2 | 4 | $-22.08 |
 | KOKC | 19 | 10 | 9 | $+13.73 |
 | KPHL | 4 | 3 | 1 | $-15.55 |
@@ -74,9 +74,6 @@ xychart-beta
 
 | Station | Settles | Bucket | Side | Price | Qty |
 |:--|:--|:--|:--|--:|--:|
-| KAUS | 2026-11-21 | ≤73° | YES | $0.40 | 31 |
-| KMDW | 2026-11-21 | 70–71° | NO | $0.52 | 28 |
-| KLAS | 2026-11-26 | 68–69° | NO | $0.32 | 33 |
 | KSEA | 2026-11-27 | 48–49° | NO | $0.49 | 2 |
 | KDFW | 2026-12-04 | 74–75° | NO | $0.34 | 30 |
 | KHOU | 2026-12-04 | 85–86° | NO | $0.21 | 10 |
@@ -94,6 +91,9 @@ xychart-beta
 | KSFO | 2026-12-22 | 55–56° | NO | $0.38 | 4 |
 | KHOU | 2026-12-24 | 51–52° | NO | $0.44 | 33 |
 | KMSY | 2026-12-24 | 50–51° | NO | $0.17 | 10 |
+| KDFW | 2026-12-25 | 61–62° | NO | $0.28 | 1 |
+| KHOU | 2026-12-25 | 61–62° | NO | $0.37 | 30 |
+| KMSY | 2026-12-25 | 53–54° | NO | $0.30 | 14 |
 
 ### Recently settled
 
